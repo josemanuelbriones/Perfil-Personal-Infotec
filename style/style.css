@@ -1,0 +1,18 @@
+:root {
+
+    --color-primario: #ebe5ce;
+    --color-secundario: #ced1c0;
+    --color-fondo: #bad1c9;
+    --color-texto: #8c162a;
+    --color-texto-secundario: #660022;
+    --fuente-principal: 'Arial', sans-serif;
+}
+
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    margin: 0;
+    padding: 0;
+}
