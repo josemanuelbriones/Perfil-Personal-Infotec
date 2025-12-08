@@ -1,5 +1,4 @@
 :root {
-
     --color-primario: #ebe5ce;
     --color-secundario: #ced1c0;
     --color-fondo: #bad1c9;
@@ -11,8 +10,95 @@
 
 body {
     background-color: var(--color-fondo);
-    color: var(--color-texto);
     font-family: var(--fuente-principal);
     margin: 0;
     padding: 0;
+}
+
+header {
+    background-color: var(--color-primario);
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+}
+
+footer {
+    background-color: var(--color-primario);
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    bottom: 0;
+}
+
+h1 {
+    color: var(--color-texto-secundario);
+    background-color: var(--color-secundario);
+}
+
+p,
+li,
+h3 {
+    color: var(--color-texto);
+}
+
+p {
+    text-align: justify;
+    margin: auto;
+    padding: 20px;
+    background-color: var(--color-secundario);
+}
+
+img {
+    border: 8px solid #660022;
+    border-radius: 50%;
+    width: 60%;
+    height: auto;
+
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    background-color: var(--color-secundario);
+}
+
+ol {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin: 5px 0;
+}
+
+h3 {
+    margin-top: 20px;
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+}
+
+h2 {
+    margin-top: 20px;
+    color: var(--color-texto);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    padding: 20px;
+    background-color: var(--color-primario);
+    border-radius: 10px;
+}
+
+.profile-info {
+    max-width: 50%;
+    text-align: center;
+    align-items: center;
+}
+
+.photo-container {
+    max-width: 50%;
+    text-align: center;
 }
